@@ -8,8 +8,9 @@
   <title>Leon Lan - International Sales & Creative Content</title>
   <link rel="preload" href="assets/fonts/barlow-condensed-500.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/bodoni-moda-400.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261207-29">
-  <script src="script.js?v=20261207-29" defer></script>
+  <link rel="preload" href="assets/leon-portrait.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css?v=20261207-30">
+  <script src="script.js?v=20261207-30" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -53,7 +54,7 @@
         <p>Product Developer</p>
       </div>
       <figure class="hero-image">
-        <img src="assets/leon-portrait.jpeg" alt="Portrait of Leon Lan" width="4096" height="2730" fetchpriority="high">
+        <img src="assets/leon-portrait.webp" alt="Portrait of Leon Lan" width="4096" height="2730" fetchpriority="high" data-fallback="assets/leon-portrait.jpeg">
       </figure>
       <a class="featured-work" href="#work" aria-label="View featured work">
         <svg viewBox="0 0 132 150" aria-hidden="true">
@@ -118,17 +119,17 @@
       </div>
       <div class="project-carousel" data-carousel aria-label="Toys R Us and Sanrio project images">
         <div class="project-slides">
-          <figure class="project-slide is-active" data-slide><img src="assets/projects/sanrio/01.jpg" alt="Sanrio two-dimensional product design" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/02.jpg" alt="Sanrio two-dimensional product design 2" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (2)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/03.jpg" alt="Sanrio two-dimensional product design 3" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (3)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/04.jpg" alt="Sanrio two-dimensional product design 4" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (4)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/05.jpg" alt="Sanrio two-dimensional product design 5" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (5)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/06.jpg" alt="Pochacco product design" width="1800" height="1012"><figcaption>TOYS“R”US × SANRIO — POCHACCO</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/07.jpg" alt="Sanrio product packaging design" width="900" height="900"><figcaption>TOYS“R”US × SANRIO — 2. PACKAGING DESIGN</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/08.jpg" alt="Sanrio three-dimensional plastic confirmation samples" width="1800" height="1200"><figcaption>TOYS“R”US × SANRIO — 3. 3D PLASTIC CONFIRM</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/09.jpg" alt="Sanrio product delivery presentation" width="1080" height="1350"><figcaption>TOYS“R”US × SANRIO — 4. PRODUCT DELIVERY</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/10.jpg" alt="Sanrio marketing image created for the client" width="1080" height="1350"><figcaption>TOYS“R”US × SANRIO — 5. MARKETING IMAGE</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/sanrio/11.jpg" alt="Customer thank-you letter for the Sanrio project" width="941" height="568"><figcaption>TOYS“R”US × SANRIO — CUSTOMER THANK-YOU LETTER</figcaption></figure>
+          <figure class="project-slide is-active" data-slide><img data-src="assets/projects/sanrio/01.webp" alt="Sanrio two-dimensional product design" width="1800" height="1012" data-fallback="assets/projects/sanrio/01.jpg"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/02.webp" alt="Sanrio two-dimensional product design 2" width="1800" height="1012" data-fallback="assets/projects/sanrio/02.jpg"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (2)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/03.webp" alt="Sanrio two-dimensional product design 3" width="1800" height="1012" data-fallback="assets/projects/sanrio/03.jpg"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (3)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/04.webp" alt="Sanrio two-dimensional product design 4" width="1800" height="1012" data-fallback="assets/projects/sanrio/04.jpg"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (4)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/05.webp" alt="Sanrio two-dimensional product design 5" width="1800" height="1012" data-fallback="assets/projects/sanrio/05.jpg"><figcaption>TOYS“R”US × SANRIO — 1. 2D DESIGN (5)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/06.webp" alt="Pochacco product design" width="1800" height="1012" data-fallback="assets/projects/sanrio/06.jpg"><figcaption>TOYS“R”US × SANRIO — POCHACCO</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/07.webp" alt="Sanrio product packaging design" width="900" height="900" data-fallback="assets/projects/sanrio/07.jpg"><figcaption>TOYS“R”US × SANRIO — 2. PACKAGING DESIGN</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/08.webp" alt="Sanrio three-dimensional plastic confirmation samples" width="1800" height="1200" data-fallback="assets/projects/sanrio/08.jpg"><figcaption>TOYS“R”US × SANRIO — 3. 3D PLASTIC CONFIRM</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/09.webp" alt="Sanrio product delivery presentation" width="1080" height="1350" data-fallback="assets/projects/sanrio/09.jpg"><figcaption>TOYS“R”US × SANRIO — 4. PRODUCT DELIVERY</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/10.webp" alt="Sanrio marketing image created for the client" width="1080" height="1350" data-fallback="assets/projects/sanrio/10.jpg"><figcaption>TOYS“R”US × SANRIO — 5. MARKETING IMAGE</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/sanrio/11.webp" alt="Customer thank-you letter for the Sanrio project" width="941" height="568" data-fallback="assets/projects/sanrio/11.jpg"><figcaption>TOYS“R”US × SANRIO — CUSTOMER THANK-YOU LETTER</figcaption></figure>
         </div>
         <button class="carousel-arrow carousel-prev" type="button" data-carousel-prev aria-label="Previous Sanrio image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="M9 1 1 8l8 7M2 8h29"/></svg></button>
         <button class="carousel-arrow carousel-next" type="button" data-carousel-next aria-label="Next Sanrio image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="m23 1 8 7-8 7M30 8H1"/></svg></button>
@@ -147,16 +148,16 @@
       </div>
       <div class="project-carousel" data-carousel aria-label="NBCUniversal Studios project images">
         <div class="project-slides">
-          <figure class="project-slide is-active" data-slide><img src="assets/projects/nbcu/01.jpg" alt="NBCUniversal Studios two-dimensional design" width="1261" height="1800"><figcaption>NBCUNIVERSAL STUDIOS — 1. 2D DESIGN</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/02.jpg" alt="Shield product image 1" width="1800" height="1198"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 1</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/03.jpg" alt="Shield product image 2" width="1800" height="1198"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 2</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/04.jpg" alt="Shield product image 3" width="1800" height="1198"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 3</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/05.jpg" alt="Shield product image 4" width="1800" height="1198"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 4</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/06.jpg" alt="Custom Axe product" width="1800" height="1800"><figcaption>NBCUNIVERSAL STUDIOS — AXE</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/07.jpg" alt="Custom Stake product" width="1800" height="1012"><figcaption>NBCUNIVERSAL STUDIOS — STAKE</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/08.jpg" alt="Custom Sword product" width="1800" height="1197"><figcaption>NBCUNIVERSAL STUDIOS — SWORD</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/09.jpg" alt="Custom Fishleg product" width="1197" height="1800"><figcaption>NBCUNIVERSAL STUDIOS — FISHLEG</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/nbcu/10.jpg" alt="Customer thank-you letter for the NBCUniversal project" width="953" height="431"><figcaption>NBCUNIVERSAL STUDIOS — CUSTOMER THANK-YOU LETTER</figcaption></figure>
+          <figure class="project-slide is-active" data-slide><img data-src="assets/projects/nbcu/01.webp" alt="NBCUniversal Studios two-dimensional design" width="1261" height="1800" data-fallback="assets/projects/nbcu/01.jpg"><figcaption>NBCUNIVERSAL STUDIOS — 1. 2D DESIGN</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/02.webp" alt="Shield product image 1" width="1800" height="1198" data-fallback="assets/projects/nbcu/02.jpg"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 1</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/03.webp" alt="Shield product image 2" width="1800" height="1198" data-fallback="assets/projects/nbcu/03.jpg"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 2</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/04.webp" alt="Shield product image 3" width="1800" height="1198" data-fallback="assets/projects/nbcu/04.jpg"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 3</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/05.webp" alt="Shield product image 4" width="1800" height="1198" data-fallback="assets/projects/nbcu/05.jpg"><figcaption>NBCUNIVERSAL STUDIOS — SHIELD 4</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/06.webp" alt="Custom Axe product" width="1800" height="1800" data-fallback="assets/projects/nbcu/06.jpg"><figcaption>NBCUNIVERSAL STUDIOS — AXE</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/07.webp" alt="Custom Stake product" width="1800" height="1012" data-fallback="assets/projects/nbcu/07.jpg"><figcaption>NBCUNIVERSAL STUDIOS — STAKE</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/08.webp" alt="Custom Sword product" width="1800" height="1197" data-fallback="assets/projects/nbcu/08.jpg"><figcaption>NBCUNIVERSAL STUDIOS — SWORD</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/09.webp" alt="Custom Fishleg product" width="1197" height="1800" data-fallback="assets/projects/nbcu/09.jpg"><figcaption>NBCUNIVERSAL STUDIOS — FISHLEG</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/nbcu/10.webp" alt="Customer thank-you letter for the NBCUniversal project" width="953" height="431" data-fallback="assets/projects/nbcu/10.jpg"><figcaption>NBCUNIVERSAL STUDIOS — CUSTOMER THANK-YOU LETTER</figcaption></figure>
         </div>
         <button class="carousel-arrow carousel-prev" type="button" data-carousel-prev aria-label="Previous NBCUniversal image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="M9 1 1 8l8 7M2 8h29"/></svg></button>
         <button class="carousel-arrow carousel-next" type="button" data-carousel-next aria-label="Next NBCUniversal image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="m23 1 8 7-8 7M30 8H1"/></svg></button>
@@ -175,13 +176,13 @@
       </div>
       <div class="project-carousel" data-carousel aria-label="GMMTV project images">
         <div class="project-slides">
-          <figure class="project-slide is-active" data-slide><img src="assets/projects/gmmtv/01.jpg" alt="GMMTV two-dimensional product design" width="1798" height="1013"><figcaption>GMMTV — 1. 2D DESIGN</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/02.jpg" alt="GMMTV packaging design" width="1133" height="1140"><figcaption>GMMTV — 2. PACKAGING DESIGN</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/03.jpg" alt="GMMTV packaging design 2" width="1257" height="1246"><figcaption>GMMTV — 2. PACKAGING DESIGN (2)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/04.jpg" alt="GMMTV three-dimensional plastic confirmation" width="1800" height="1350"><figcaption>GMMTV — 3. 3D PLASTIC CONFIRM</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/05.jpg" alt="GMMTV product delivery" width="1260" height="1241"><figcaption>GMMTV — 4. PRODUCT DELIVERY</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/06.jpg" alt="GMMTV product delivery 2" width="1263" height="1249"><figcaption>GMMTV — 4. PRODUCT DELIVERY (2)</figcaption></figure>
-          <figure class="project-slide" data-slide><img src="assets/projects/gmmtv/07.jpg" alt="GMMTV marketing image created for the client" width="947" height="1269"><figcaption>GMMTV — 5. MARKETING IMAGE</figcaption></figure>
+          <figure class="project-slide is-active" data-slide><img data-src="assets/projects/gmmtv/01.webp" alt="GMMTV two-dimensional product design" width="1798" height="1013" data-fallback="assets/projects/gmmtv/01.jpg"><figcaption>GMMTV — 1. 2D DESIGN</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/02.webp" alt="GMMTV packaging design" width="1133" height="1140" data-fallback="assets/projects/gmmtv/02.jpg"><figcaption>GMMTV — 2. PACKAGING DESIGN</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/03.webp" alt="GMMTV packaging design 2" width="1257" height="1246" data-fallback="assets/projects/gmmtv/03.jpg"><figcaption>GMMTV — 2. PACKAGING DESIGN (2)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/04.webp" alt="GMMTV three-dimensional plastic confirmation" width="1800" height="1350" data-fallback="assets/projects/gmmtv/04.jpg"><figcaption>GMMTV — 3. 3D PLASTIC CONFIRM</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/05.webp" alt="GMMTV product delivery" width="1260" height="1241" data-fallback="assets/projects/gmmtv/05.jpg"><figcaption>GMMTV — 4. PRODUCT DELIVERY</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/06.webp" alt="GMMTV product delivery 2" width="1263" height="1249" data-fallback="assets/projects/gmmtv/06.jpg"><figcaption>GMMTV — 4. PRODUCT DELIVERY (2)</figcaption></figure>
+          <figure class="project-slide" data-slide><img data-src="assets/projects/gmmtv/07.webp" alt="GMMTV marketing image created for the client" width="947" height="1269" data-fallback="assets/projects/gmmtv/07.jpg"><figcaption>GMMTV — 5. MARKETING IMAGE</figcaption></figure>
         </div>
         <button class="carousel-arrow carousel-prev" type="button" data-carousel-prev aria-label="Previous GMMTV image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="M9 1 1 8l8 7M2 8h29"/></svg></button>
         <button class="carousel-arrow carousel-next" type="button" data-carousel-next aria-label="Next GMMTV image"><svg aria-hidden="true" viewBox="0 0 32 16"><path d="m23 1 8 7-8 7M30 8H1"/></svg></button>
@@ -193,16 +194,16 @@
       <div class="profile-gallery-spacer" aria-hidden="true"></div>
       <div class="profile-gallery-strip" aria-label="Leon Lan at exhibitions and client meetings">
         <figure class="profile-photo">
-          <img src="assets/exhibitions/leon-client-portrait.jpg" alt="Leon Lan with a client at an international toy exhibition" width="1280" height="1707" loading="lazy">
+          <img src="assets/exhibitions/leon-client-portrait.webp" alt="Leon Lan with a client at an international toy exhibition" width="1280" height="1707" loading="lazy" data-fallback="assets/exhibitions/leon-client-portrait.jpg">
         </figure>
         <figure class="profile-photo">
-          <img src="assets/exhibitions/leon-product-meeting.jpg" alt="Leon Lan discussing a product with exhibition visitors" width="1920" height="1280" loading="lazy">
+          <img src="assets/exhibitions/leon-product-meeting.webp" alt="Leon Lan discussing a product with exhibition visitors" width="1920" height="1280" loading="lazy" data-fallback="assets/exhibitions/leon-product-meeting.jpg">
         </figure>
         <figure class="profile-photo">
-          <img src="assets/exhibitions/leon-catalog-presentation.jpg" alt="Leon Lan presenting a catalog to a trade-show visitor" width="1707" height="1280" loading="lazy">
+          <img src="assets/exhibitions/leon-catalog-presentation.webp" alt="Leon Lan presenting a catalog to a trade-show visitor" width="1707" height="1280" loading="lazy" data-fallback="assets/exhibitions/leon-catalog-presentation.jpg">
         </figure>
         <figure class="profile-photo">
-          <img src="assets/exhibitions/leon-client-meeting.jpg" alt="Leon Lan presenting company information during a client meeting" width="1706" height="1280" loading="lazy">
+          <img src="assets/exhibitions/leon-client-meeting.webp" alt="Leon Lan presenting company information during a client meeting" width="1706" height="1280" loading="lazy" data-fallback="assets/exhibitions/leon-client-meeting.jpg">
         </figure>
       </div>
     </section>
@@ -214,10 +215,10 @@
           <article class="design-year">
             <time datetime="2023">2023</time><h3>PLANT LIGHTING CATALOG</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Plant lighting catalog images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 1"><img src="assets/about-design/2023/catalog-01.png" alt="Plant lighting catalog page 1" width="948" height="1346" loading="lazy" decoding="async"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 01/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 2"><img src="assets/about-design/2023/catalog-02.png" alt="Plant lighting catalog page 2" width="950" height="1346" loading="lazy" decoding="async"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 02/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 3"><img src="assets/about-design/2023/catalog-03.png" alt="Plant lighting catalog page 3" width="948" height="1328" loading="lazy" decoding="async"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 03/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 4"><img src="assets/about-design/2023/catalog-04.png" alt="Plant lighting catalog page 4" width="952" height="1352" loading="lazy" decoding="async"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 04/04</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 1"><img data-src="assets/about-design/2023/catalog-01.webp" alt="Plant lighting catalog page 1" width="948" height="1346" loading="lazy" decoding="async" data-fallback="assets/about-design/2023/catalog-01.png"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 01/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 2"><img data-src="assets/about-design/2023/catalog-02.webp" alt="Plant lighting catalog page 2" width="950" height="1346" loading="lazy" decoding="async" data-fallback="assets/about-design/2023/catalog-02.png"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 02/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 3"><img data-src="assets/about-design/2023/catalog-03.webp" alt="Plant lighting catalog page 3" width="948" height="1328" loading="lazy" decoding="async" data-fallback="assets/about-design/2023/catalog-03.png"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 03/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting catalog page 4"><img data-src="assets/about-design/2023/catalog-04.webp" alt="Plant lighting catalog page 4" width="952" height="1352" loading="lazy" decoding="async" data-fallback="assets/about-design/2023/catalog-04.png"></button><figcaption class="sr-only">PLANT LIGHTING CATALOG · 04/04</figcaption></figure>
             </div></div>
             <p>Independently designed and produced a complete catalog for a plant lighting company.</p>
           </article>
@@ -225,7 +226,7 @@
           <article class="design-year">
             <time datetime="2023">2023</time><h3>PLANT LIGHTING WEBSITE</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Plant lighting website image"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting website design"><img src="assets/about-design/2023/website.png" alt="Plant lighting website design" width="3164" height="1776" loading="lazy" decoding="async"></button><figcaption class="sr-only">PLANT LIGHTING WEBSITE</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge plant lighting website design"><img data-src="assets/about-design/2023/website.webp" alt="Plant lighting website design" width="3164" height="1776" loading="lazy" decoding="async" data-fallback="assets/about-design/2023/website.png"></button><figcaption class="sr-only">PLANT LIGHTING WEBSITE</figcaption></figure>
             </div></div>
             <p>Independently designed and built a website for a plant lighting company.</p>
           </article>
@@ -233,9 +234,9 @@
           <article class="design-year">
             <time datetime="2024">2024</time><h3>COMPANY PROFILE DECK</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Company profile deck images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 1"><img src="assets/about-design/2024/company-profile-01.png" alt="Company profile presentation page 1" width="2040" height="1144" loading="lazy" decoding="async"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 01/03</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 2"><img src="assets/about-design/2024/company-profile-02.png" alt="Company profile presentation page 2" width="2036" height="1143" loading="lazy" decoding="async"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 02/03</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 3"><img src="assets/about-design/2024/company-profile-03.png" alt="Company profile presentation page 3" width="2033" height="1147" loading="lazy" decoding="async"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 03/03</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 1"><img data-src="assets/about-design/2024/company-profile-01.webp" alt="Company profile presentation page 1" width="2040" height="1144" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/company-profile-01.png"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 01/03</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 2"><img data-src="assets/about-design/2024/company-profile-02.webp" alt="Company profile presentation page 2" width="2036" height="1143" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/company-profile-02.png"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 02/03</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge company profile deck page 3"><img data-src="assets/about-design/2024/company-profile-03.webp" alt="Company profile presentation page 3" width="2033" height="1147" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/company-profile-03.png"></button><figcaption class="sr-only">COMPANY PROFILE DECK · 03/03</figcaption></figure>
             </div></div>
             <p>Independently designed a company introduction deck for client emails and in-person visits.</p>
           </article>
@@ -243,8 +244,8 @@
           <article class="design-year">
             <time datetime="2024">2024</time><h3>BUSINESS CARD</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Business card images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge business card design 1"><img src="assets/about-design/2024/business-card-01.png" alt="Company business card design 1" width="2688" height="1536" loading="lazy" decoding="async"></button><figcaption class="sr-only">BUSINESS CARD · 01/02</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge business card design 2"><img src="assets/about-design/2024/business-card-02.png" alt="Company business card design 2" width="2688" height="1536" loading="lazy" decoding="async"></button><figcaption class="sr-only">BUSINESS CARD · 02/02</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge business card design 1"><img data-src="assets/about-design/2024/business-card-01.webp" alt="Company business card design 1" width="2688" height="1536" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/business-card-01.png"></button><figcaption class="sr-only">BUSINESS CARD · 01/02</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge business card design 2"><img data-src="assets/about-design/2024/business-card-02.webp" alt="Company business card design 2" width="2688" height="1536" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/business-card-02.png"></button><figcaption class="sr-only">BUSINESS CARD · 02/02</figcaption></figure>
             </div></div>
             <p>Independently designed and produced the company business card.</p>
           </article>
@@ -252,9 +253,9 @@
           <article class="design-year">
             <time datetime="2024">2024</time><h3>TOY COMPANY CATALOG</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Toy company catalog images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 1"><img src="assets/about-design/2024/toy-catalog-01.png" alt="Toy company catalog page 1" width="1500" height="1131" loading="lazy" decoding="async"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 01/03</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 2"><img src="assets/about-design/2024/toy-catalog-02.png" alt="Toy company catalog page 2" width="1496" height="1128" loading="lazy" decoding="async"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 02/03</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 3"><img src="assets/about-design/2024/toy-catalog-03.png" alt="Toy company catalog page 3" width="1499" height="1132" loading="lazy" decoding="async"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 03/03</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 1"><img data-src="assets/about-design/2024/toy-catalog-01.webp" alt="Toy company catalog page 1" width="1500" height="1131" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/toy-catalog-01.png"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 01/03</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 2"><img data-src="assets/about-design/2024/toy-catalog-02.webp" alt="Toy company catalog page 2" width="1496" height="1128" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/toy-catalog-02.png"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 02/03</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge toy company catalog page 3"><img data-src="assets/about-design/2024/toy-catalog-03.webp" alt="Toy company catalog page 3" width="1499" height="1132" loading="lazy" decoding="async" data-fallback="assets/about-design/2024/toy-catalog-03.png"></button><figcaption class="sr-only">TOY COMPANY CATALOG · 03/03</figcaption></figure>
             </div></div>
             <p>Independently produced a complete catalog for a toy company.</p>
           </article>
@@ -263,7 +264,7 @@
             <time datetime="2025">2025</time><h3>AI PRODUCT VIDEO</h3>
             <div class="design-carousel">
               <button class="design-image-button" type="button" data-video-open data-lightbox-caption="AI PRODUCT VIDEO" aria-label="Enlarge and play the AI product video">
-                <video src="assets/about-design/2025/ai-product-video.mp4" muted loop autoplay playsinline preload="metadata" aria-label="AI-generated Uni Dog product video"></video>
+                <video data-src="assets/about-design/2025/ai-product-video.mp4" muted loop autoplay playsinline preload="metadata" aria-label="AI-generated Uni Dog product video"></video>
               </button>
             </div>
             <p>Independently created an AI-generated product video for Uni Dog.</p>
@@ -272,8 +273,8 @@
           <article class="design-year">
             <time datetime="2025">2025</time><h3>CHRISTMAS CAMPAIGN</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Christmas promotional photography images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge Christmas promotional photography 1"><img src="assets/about-design/2025/christmas-01.png" alt="Christmas promotional product photography 1" width="896" height="1200" loading="lazy" decoding="async"></button><figcaption class="sr-only">CHRISTMAS PROMOTIONAL PHOTOGRAPHY · 01/02</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge Christmas promotional photography 2"><img src="assets/about-design/2025/christmas-02.png" alt="Christmas promotional product photography 2" width="1414" height="2000" loading="lazy" decoding="async"></button><figcaption class="sr-only">CHRISTMAS PROMOTIONAL PHOTOGRAPHY · 02/02</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge Christmas promotional photography 1"><img data-src="assets/about-design/2025/christmas-01.webp" alt="Christmas promotional product photography 1" width="896" height="1200" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/christmas-01.png"></button><figcaption class="sr-only">CHRISTMAS PROMOTIONAL PHOTOGRAPHY · 01/02</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge Christmas promotional photography 2"><img data-src="assets/about-design/2025/christmas-02.webp" alt="Christmas promotional product photography 2" width="1414" height="2000" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/christmas-02.png"></button><figcaption class="sr-only">CHRISTMAS PROMOTIONAL PHOTOGRAPHY · 02/02</figcaption></figure>
             </div></div>
             <p>Independently designed and produced Christmas promotional photography.</p>
           </article>
@@ -281,10 +282,10 @@
           <article class="design-year">
             <time datetime="2025">2025</time><h3>TRADE SHOW INVITATION</h3>
             <div class="design-carousel" data-carousel data-interval="3000" aria-label="Trade show invitation images"><div class="design-slides">
-              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation 1"><img src="assets/about-design/2025/invitation-01.png" alt="Company trade show invitation 1" width="980" height="1346" loading="lazy" decoding="async"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 01/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation 2"><img src="assets/about-design/2025/invitation-02.png" alt="Company trade show invitation 2" width="793" height="1132" loading="lazy" decoding="async"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 02/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation email footer"><img src="assets/about-design/2025/invitation-03.png" alt="Company trade show invitation email footer" width="1200" height="300" loading="lazy" decoding="async"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 03/04</figcaption></figure>
-              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation poster"><img src="assets/about-design/2025/invitation-04.png" alt="Company trade show invitation poster" width="1414" height="2000" loading="lazy" decoding="async"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 04/04</figcaption></figure>
+              <figure class="design-slide is-active" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation 1"><img data-src="assets/about-design/2025/invitation-01.webp" alt="Company trade show invitation 1" width="980" height="1346" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/invitation-01.png"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 01/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation 2"><img data-src="assets/about-design/2025/invitation-02.webp" alt="Company trade show invitation 2" width="793" height="1132" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/invitation-02.png"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 02/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation email footer"><img data-src="assets/about-design/2025/invitation-03.webp" alt="Company trade show invitation email footer" width="1200" height="300" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/invitation-03.png"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 03/04</figcaption></figure>
+              <figure class="design-slide" data-slide><button class="design-image-button" type="button" data-lightbox-open aria-label="Enlarge trade show invitation poster"><img data-src="assets/about-design/2025/invitation-04.webp" alt="Company trade show invitation poster" width="1414" height="2000" loading="lazy" decoding="async" data-fallback="assets/about-design/2025/invitation-04.png"></button><figcaption class="sr-only">TRADE SHOW INVITATION · 04/04</figcaption></figure>
             </div></div>
             <p>Independently designed and produced the company trade show invitation.</p>
           </article>

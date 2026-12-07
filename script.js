@@ -23,6 +23,19 @@ let labelSwapTimer;
 let labelIsSwitching = false;
 const labelExitDuration = 360;
 
+function loadImage(image) {
+  if (!image || image.getAttribute("src") || !image.dataset.src) return;
+  image.decoding = "async";
+  image.src = image.dataset.src;
+}
+
+document.addEventListener("error", (event) => {
+  const image = event.target;
+  if (!(image instanceof HTMLImageElement) || !image.dataset.fallback || image.dataset.fallbackUsed) return;
+  image.dataset.fallbackUsed = "true";
+  image.src = image.dataset.fallback;
+}, true);
+
 function syncLabelVisibility() {
   const labelShouldBeVisible = !labelIsSwitching
     && (currentHeaderState === "work" || currentHeaderState === "about")
@@ -192,6 +205,11 @@ const carouselControllers = carousels.map((carousel) => {
   let pointerStartY = 0;
   let suppressClick = false;
 
+  const loadNearby = () => {
+    loadImage(slides[activeIndex]?.querySelector("img"));
+    loadImage(slides[(activeIndex + 1) % slides.length]?.querySelector("img"));
+  };
+
   const showSlide = (nextIndex) => {
     activeIndex = (nextIndex + slides.length) % slides.length;
     slides.forEach((slide, index) => {
@@ -200,6 +218,7 @@ const carouselControllers = carousels.map((carousel) => {
       slide.setAttribute("aria-hidden", String(!isActive));
       if (slide.matches(".project-slide")) slide.tabIndex = isActive ? 0 : -1;
     });
+    if (isVisible) loadNearby();
   };
 
   const stop = () => clearInterval(timer);
@@ -251,12 +270,26 @@ const carouselControllers = carousels.map((carousel) => {
   return {
     start,
     stop,
+    preload: loadNearby,
     setVisible(value) {
       isVisible = value;
-      value ? start() : stop();
+      if (value) {
+        loadNearby();
+        start();
+      } else {
+        stop();
+      }
     }
   };
 });
+
+const carouselPreloadObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    carouselControllers[carousels.indexOf(entry.target)].preload();
+    carouselPreloadObserver.unobserve(entry.target);
+  });
+}, { rootMargin: "600px 0px", threshold: 0 });
 
 const carouselObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
@@ -265,10 +298,26 @@ const carouselObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.25 });
 
-carousels.forEach((carousel) => carouselObserver.observe(carousel));
+carousels.forEach((carousel) => {
+  carouselPreloadObserver.observe(carousel);
+  carouselObserver.observe(carousel);
+});
 document.addEventListener("visibilitychange", () => {
   carouselControllers.forEach((controller) => document.hidden ? controller.stop() : controller.start());
 });
+
+const deferredVideoObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    const video = entry.target;
+    video.src = video.dataset.src;
+    video.removeAttribute("data-src");
+    video.play().catch(() => {});
+    deferredVideoObserver.unobserve(video);
+  });
+}, { rootMargin: "600px 0px" });
+
+document.querySelectorAll("video[data-src]").forEach((video) => deferredVideoObserver.observe(video));
 
 const lightbox = document.querySelector("[data-lightbox]");
 const lightboxMedia = lightbox.querySelector("[data-lightbox-media]");
@@ -306,13 +355,20 @@ async function showLightboxItem(nextIndex) {
     const nextAsset = new Image();
     nextAsset.alt = sourceImage.alt;
     nextAsset.decoding = "async";
-    nextAsset.src = sourceImage.currentSrc || sourceImage.src;
-    const loaded = nextAsset.complete && nextAsset.naturalWidth > 0
-      ? true
-      : await new Promise((resolve) => {
-          nextAsset.addEventListener("load", () => resolve(true), { once: true });
-          nextAsset.addEventListener("error", () => resolve(false), { once: true });
-        });
+    const source = sourceImage.currentSrc || sourceImage.getAttribute("src") || sourceImage.dataset.src;
+    const loaded = await new Promise((resolve) => {
+      let fallbackUsed = false;
+      nextAsset.addEventListener("load", () => resolve(true), { once: true });
+      nextAsset.addEventListener("error", () => {
+        if (!fallbackUsed && sourceImage.dataset.fallback) {
+          fallbackUsed = true;
+          nextAsset.src = sourceImage.dataset.fallback;
+        } else {
+          resolve(false);
+        }
+      });
+      nextAsset.src = source;
+    });
     if (!loaded || request !== lightboxRequest || lightbox.hidden) return;
     await nextAsset.decode().catch(() => {});
     if (request !== lightboxRequest || lightbox.hidden) return;
@@ -323,7 +379,7 @@ async function showLightboxItem(nextIndex) {
     currentLightboxAsset.muted = true;
     currentLightboxAsset.loop = true;
     currentLightboxAsset.playsInline = true;
-    currentLightboxAsset.src = sourceVideo.currentSrc || sourceVideo.src;
+    currentLightboxAsset.src = sourceVideo.currentSrc || sourceVideo.getAttribute("src") || sourceVideo.dataset.src;
     currentLightboxAsset.play().catch(() => {});
   }
   lightboxCaption.textContent = caption;
