@@ -572,13 +572,27 @@ figure, p, dl, dd { margin: 0; }
   .profile-gallery-strip { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 0; }
   .profile-photo { width: 100%; }
 
-  .about { min-height: 640px; }
-  .about-sticky { min-height: 640px; }
-  .about-design-track { gap: 12px; padding: 32vh 16px 24px; }
-  .design-year { width: 80vw; min-width: 80vw; }
+  .about { height: auto; min-height: 0; overflow: visible; }
+  .about-sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 640px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-padding-inline: 16px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    touch-action: pan-x pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+  .about-sticky::-webkit-scrollbar { display: none; }
+  .about-design-track { gap: 12px; padding: 32vh 16px 24px; opacity: 1; transform: none; will-change: auto; }
+  .design-year { width: 80vw; min-width: 80vw; scroll-snap-align: start; }
   .design-year > time { height: 40px; font-size: 58px; }
   .design-year h3 { height: auto; min-height: 25px; margin: 7px 0 12px; font-size: 28px; line-height: .9; white-space: normal; }
-  .design-carousel { width: 100%; height: auto; aspect-ratio: 1; touch-action: pan-y; }
+  .design-carousel { width: 100%; height: auto; aspect-ratio: 1; touch-action: manipulation; }
   .design-year > p { width: 100%; margin-top: 14px; font-size: 16px; line-height: 1.25; }
 
   .contact { min-height: 100svh; padding: 30vh 16px max(18px, env(safe-area-inset-bottom)); }

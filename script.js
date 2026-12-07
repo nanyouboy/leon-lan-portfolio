@@ -116,7 +116,9 @@ function updateHeroScroll(immediate = false) {
   const nextHeaderState = isContact ? "contact" : isAbout ? "about" : isProfile ? "profile" : isWork ? "work" : "home";
   const nextIsScrolled = scrollPosition > 28;
   const desiredScale = isProfile || isContact ? 1 : isWork || isAbout ? .25 : 1 - progress * .75;
-  const isLeavingSmallLabel = (currentHeaderState === "work" || currentHeaderState === "about") && (nextHeaderState === "profile" || nextHeaderState === "contact");
+  const isLeavingSmallLabel = desktopHeader.matches
+    && (currentHeaderState === "work" || currentHeaderState === "about")
+    && (nextHeaderState === "profile" || nextHeaderState === "contact");
 
   if (isLeavingSmallLabel && !reduceMotion) {
     clearTimeout(scaleReleaseTimer);
@@ -137,7 +139,8 @@ function updateHeroScroll(immediate = false) {
 
   if (nextHeaderState !== currentHeaderState) {
     const nextSectionName = isAbout ? "ABOUT" : "WORK";
-    const isSwitchingSmallLabels = (currentHeaderState === "work" || currentHeaderState === "about")
+    const isSwitchingSmallLabels = desktopHeader.matches
+      && (currentHeaderState === "work" || currentHeaderState === "about")
       && (nextHeaderState === "work" || nextHeaderState === "about")
       && sectionName.textContent !== nextSectionName;
 
@@ -165,6 +168,11 @@ function updateHeroScroll(immediate = false) {
   if (nextIsScrolled !== headerIsScrolled) {
     header.classList.toggle("is-scrolled", nextIsScrolled);
     headerIsScrolled = nextIsScrolled;
+  }
+
+  if (!desktopHeader.matches) {
+    currentScale = targetScale;
+    return;
   }
 
   if (immediate) {
@@ -462,6 +470,19 @@ let aboutCurrentX = 0;
 let aboutFrame = 0;
 
 function updateAboutGeometry() {
+  if (!desktopHeader.matches) {
+    if (aboutFrame) window.cancelAnimationFrame(aboutFrame);
+    aboutFrame = 0;
+    aboutTravel = 0;
+    aboutTargetX = 0;
+    aboutCurrentX = 0;
+    aboutSection.style.height = "";
+    aboutTop = aboutSection.offsetTop;
+    document.documentElement.style.setProperty("--about-x", "0px");
+    document.documentElement.style.setProperty("--about-intro", "1");
+    document.documentElement.style.setProperty("--about-intro-y", "0px");
+    return;
+  }
   aboutTravel = Math.max(0, aboutTrack.scrollWidth - window.innerWidth);
   aboutSection.style.height = `${window.innerHeight + aboutTravel}px`;
   aboutTop = aboutSection.offsetTop;
@@ -480,6 +501,7 @@ function renderAboutTrack() {
 }
 
 function updateAboutScroll(immediate = false) {
+  if (!desktopHeader.matches) return;
   const progress = aboutTravel > 0 ? Math.min(Math.max((window.scrollY - aboutTop) / aboutTravel, 0), 1) : 0;
   const introDistance = window.innerHeight * .45;
   const introProgress = Math.min(Math.max((window.scrollY - (aboutTop - introDistance)) / introDistance, 0), 1);
